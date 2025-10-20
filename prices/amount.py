@@ -46,11 +46,6 @@ class Amount(object):
             return self.value > other.value
         return NotImplemented
 
-    def __ge__(self, other):
-        if self == other:
-            return True
-        return self > other
-
     def __eq__(self, other):
         if isinstance(other, Amount):
             return (
@@ -86,16 +81,6 @@ class Amount(object):
 
     def __div__(self, other):
         return self.__truediv__(other)
-
-    def __add__(self, other):
-        if isinstance(other, Amount):
-            if other.currency != self.currency:
-                raise ValueError(
-                    'Cannot add amount in %r to %r' % (
-                        self.currency, other.currency))
-            value = self.value + other.value
-            return Amount(value=value, currency=self.currency)
-        return NotImplemented
 
     def __sub__(self, other):
         if isinstance(other, Amount):
