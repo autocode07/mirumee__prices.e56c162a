@@ -22,7 +22,8 @@ class Tax(object):
     def calculate_tax(self, price):
         """Calculate the tax amount.
         """
-        raise NotImplementedError()
+        """TODO: Implement this function"""
+        pass
 
 
 class LinearTax(Tax):

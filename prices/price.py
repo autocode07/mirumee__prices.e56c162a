@@ -5,7 +5,7 @@ import warnings
 from .amount import Amount
 
 
-class Price(object):
+class Price():
     """A price, provides amounts for net, gross (incl. tax) and tax.
     """
     __slots__ = ('net', 'gross')

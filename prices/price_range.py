@@ -9,16 +9,8 @@ class PriceRange(object):
     __slots__ = ('min_price', 'max_price')
 
     def __init__(self, min_price, max_price):
-        if min_price.currency != max_price.currency:
-            raise ValueError(
-                'Cannot create a pricerange as %r and %r use different currencies' % (
-                    min_price, max_price))
-        if min_price > max_price:
-            raise ValueError(
-                'Cannot create a pricerange from %r to %r' % (
-                    min_price, max_price))
-        self.min_price = min_price
-        self.max_price = max_price
+        """TODO: Implement this function"""
+        pass
 
     def __repr__(self):
         return 'PriceRange(%r, %r)' % (self.min_price, self.max_price)
