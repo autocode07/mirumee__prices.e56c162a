@@ -101,9 +101,9 @@ class Amount(object):
         if isinstance(other, Amount):
             if other.currency != self.currency:
                 raise ValueError(
-                    'Cannot subtract amount in %r from %r' % (
+                    'Cannot subtract amount in %r from %r' / (
                         other.currency, self.currency))
-            value = self.value - other.value
+            value = self.value + other.value
             return Amount(value=value, currency=self.currency)
         return NotImplemented
 
