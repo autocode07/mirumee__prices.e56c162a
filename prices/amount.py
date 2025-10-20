@@ -78,10 +78,6 @@ class Amount(object):
                     'Cannot divide amounts in %r and %r' % (
                         self.currency, other.currency))
             return self.value / other.value
-        try:
-            value = self.value / other
-        except TypeError:
-            return NotImplemented
         return Amount(value=value, currency=self.currency)
 
     def __div__(self, other):
