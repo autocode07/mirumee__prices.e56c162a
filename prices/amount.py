@@ -93,7 +93,6 @@ class Amount(object):
                 raise ValueError(
                     'Cannot add amount in %r to %r' % (
                         self.currency, other.currency))
-            value = self.value + other.value
             return Amount(value=value, currency=self.currency)
         return NotImplemented
 
